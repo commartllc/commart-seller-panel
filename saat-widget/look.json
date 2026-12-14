@@ -1,0 +1,15 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "current time big, weekday and date",
+  "asked": "simple clock",
+  "theme": false,
+  "build": "holidays",
+  "things": ["wall clock dial", "flip clock tiles", "sundial", "watch face", "train station clock", "calendar page"],
+  "ideas": [
+    {"name": "Station dial", "body": "round white dial with 12 tick marks, black hour and minute hands, red second dot", "holds": "hands show the time, digital time and date beside it", "detail": "no numerals on the dial, no seconds hand", "own": false, "ground": "#F4F5F7, #FFFFFF, #111318, #E5483B; dark #16181D", "type": "default", "rows": "none", "fit": 4, "calm": false},
+    {"name": "Flip tiles", "body": "two dark rounded tiles with a hairline split, hour and minute in big white digits", "holds": "tiles hold HH and MM, weekday and date under them", "detail": "no flip shadow or gloss", "own": false, "ground": "#1B1D22, #2A2D35, #FFFFFF, #FF9F0A; dark #0E0F12", "type": "rounded", "rows": "none", "fit": 5, "calm": false},
+    {"name": "Day arc", "body": "a thin arc across the widget, a sun dot at the hour of the day on it", "holds": "dot place shows the share of the day gone, big time below", "detail": "no sunrise data", "own": false, "ground": "#1F3A5F, #2D5A8C, #FFFFFF, #FFD166; dark #0F1E33", "type": "default", "rows": "none", "fit": 3, "calm": false},
+    {"name": "Plain card", "body": "white card, large ink time, date in gray, one accent dot", "holds": "the time is the hero, date the meta line", "detail": "no graphic", "own": false, "ground": "#FFFFFF, #111318, #8A8F98, #3B82F6; dark #1C1C1E", "type": "default", "rows": "none", "fit": 5, "calm": true}
+  ]
+}
